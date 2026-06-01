@@ -1,103 +1,350 @@
 <!DOCTYPE html>
 <html lang="ms">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>BinaRumahKelantan</title>
-  <style>
-    body { margin:0; font-family: Arial, sans-serif; color:#222; }
-    header { padding:18px 8%; display:flex; justify-content:space-between; align-items:center; background:white; position:sticky; top:0; z-index:10; box-shadow:0 2px 10px #0001; }
-    .logo { font-size:24px; font-weight:800; color:#d71920; }
-    nav a { margin-left:25px; text-decoration:none; color:#222; font-weight:600; }
-    .hero { min-height:75vh; background:linear-gradient(#0008,#0006), url('berangan15.jpg') center/cover; color:white; display:flex; align-items:center; padding:0 8%; }
-    .hero-box { max-width:650px; }
-    h1 { font-size:50px; margin-bottom:15px; }
-    .hero p { font-size:21px; line-height:1.5; }
-    .btn { display:inline-block; margin-top:20px; padding:15px 28px; background:#25D366; color:white; text-decoration:none; border-radius:30px; font-weight:700; }
-    section { padding:70px 8%; }
-    h2 { font-size:34px; margin-bottom:25px; }
-    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(230px,1fr)); gap:22px; }
-    .card { padding:25px; border-radius:18px; box-shadow:0 5px 20px #0001; background:white; }
-    .card h3 { margin-top:0; color:#d71920; }
-    .gallery img { width:100%; height:240px; object-fit:cover; border-radius:18px; }
-    .dark { background:#111827; color:white; }
-    .process .card { background:#f8f8f8; }
-    footer { background:#0b1020; color:white; text-align:center; padding:30px; }
-    @media(max-width:700px){ h1{font-size:36px;} nav{display:none;} }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>BinaRumahKelantan by QR8 Properties</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, sans-serif;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+background:#f8f8f8;
+color:#222;
+}
+
+header{
+background:white;
+padding:18px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+position:sticky;
+top:0;
+z-index:999;
+box-shadow:0 2px 10px rgba(0,0,0,0.08);
+}
+
+.logo{
+font-size:30px;
+font-weight:800;
+color:#d71920;
+}
+
+.logo small{
+display:block;
+font-size:12px;
+color:#666;
+font-weight:600;
+}
+
+nav a{
+margin-left:25px;
+text-decoration:none;
+font-weight:600;
+color:#222;
+}
+
+.hero{
+height:85vh;
+background:
+linear-gradient(rgba(0,0,0,0.55),rgba(0,0,0,0.55)),
+url('berangan15.jpg');
+background-size:cover;
+background-position:center;
+display:flex;
+align-items:center;
+padding:0 8%;
+color:white;
+}
+
+.hero-content{
+max-width:700px;
+}
+
+.hero h1{
+font-size:60px;
+margin-bottom:15px;
+}
+
+.hero p{
+font-size:22px;
+line-height:1.6;
+margin-bottom:25px;
+}
+
+.btn{
+display:inline-block;
+padding:16px 30px;
+background:#25D366;
+color:white;
+border-radius:50px;
+text-decoration:none;
+font-weight:700;
+}
+
+section{
+padding:80px 8%;
+}
+
+.section-title{
+text-align:center;
+margin-bottom:50px;
+}
+
+.section-title h2{
+font-size:42px;
+margin-bottom:10px;
+}
+
+.stats{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:20px;
+}
+
+.stat{
+background:white;
+padding:30px;
+text-align:center;
+border-radius:15px;
+box-shadow:0 3px 15px rgba(0,0,0,0.08);
+}
+
+.stat h3{
+font-size:36px;
+color:#d71920;
+}
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:20px;
+}
+
+.gallery img{
+width:100%;
+height:250px;
+object-fit:cover;
+border-radius:15px;
+box-shadow:0 3px 15px rgba(0,0,0,0.1);
+}
+
+.package{
+background:white;
+padding:30px;
+border-radius:20px;
+box-shadow:0 3px 15px rgba(0,0,0,0.1);
+max-width:900px;
+margin:auto;
+text-align:center;
+}
+
+.package img{
+width:100%;
+border-radius:15px;
+}
+
+.contact{
+background:#111827;
+color:white;
+text-align:center;
+}
+
+.contact h2{
+font-size:42px;
+margin-bottom:20px;
+}
+
+.contact p{
+font-size:22px;
+margin-bottom:20px;
+}
+
+.whatsapp{
+position:fixed;
+bottom:25px;
+right:25px;
+background:#25D366;
+color:white;
+padding:16px 22px;
+border-radius:50px;
+font-weight:bold;
+text-decoration:none;
+box-shadow:0 5px 15px rgba(0,0,0,.2);
+}
+
+footer{
+background:#0b1020;
+color:white;
+text-align:center;
+padding:20px;
+}
+
+@media(max-width:768px){
+
+.hero h1{
+font-size:42px;
+}
+
+nav{
+display:none;
+}
+
+}
+
+</style>
 </head>
+
 <body>
 
 <header>
-  <div class="logo">BinaRumahKelantan</div>
-  <nav>
-    <a href="#services">Servis</a>
-    <a href="#portfolio">Projek</a>
-    <a href="#process">Proses</a>
-    <a href="#contact">Hubungi</a>
-  </nav>
-</header>
 
-<div class="hero">
-  <div class="hero-box">
-    <h1>Bina Rumah Atas Tanah Sendiri</h1>
-    <p>Servis rekabentuk, pelan, submission majlis, pembinaan, renovation, interior design dan bantuan LPPSA untuk pemilik tanah di Kelantan.</p>
-    <a class="btn" href="https://wa.me/60197781323">WhatsApp Konsultasi</a>
-  </div>
+<div class="logo">
+BinaRumahKelantan
+<small>by QR8 Properties</small>
 </div>
 
-<section id="services">
-  <h2>Servis Kami</h2>
-  <div class="grid">
-    <div class="card"><h3>Rekabentuk Rumah</h3><p>Cadangan konsep rumah mengikut bajet, tanah dan keperluan keluarga.</p></div>
-    <div class="card"><h3>Submission Majlis</h3><p>Bantuan penyediaan pelan dan urusan kelulusan pihak berkuasa berkaitan.</p></div>
-    <div class="card"><h3>Pembinaan Rumah</h3><p>Kerja pembinaan rumah atas tanah sendiri sehingga siap mengikut skop kerja.</p></div>
-    <div class="card"><h3>Renovation & Extension</h3><p>Kerja ubahsuai, tambahan ruang dan menaiktaraf kediaman sedia ada.</p></div>
-    <div class="card"><h3>Interior Design</h3><p>Cadangan susun atur dalaman, kemasan dan konsep rumah yang lebih praktikal.</p></div>
-    <div class="card"><h3>Bantuan LPPSA</h3><p>Panduan asas untuk pemilik tanah yang ingin membina rumah melalui LPPSA.</p></div>
-  </div>
+<nav>
+<a href="#about">Tentang</a>
+<a href="#projek">Projek</a>
+<a href="#pakej">Pakej</a>
+<a href="#contact">Hubungi</a>
+</nav>
+
+</header>
+
+<section class="hero">
+
+<div class="hero-content">
+
+<h1>Bina Rumah Atas Tanah Sendiri</h1>
+
+<p>
+Servis Rekabentuk, Submission Pelan,
+Pembinaan Rumah, Renovation, Interior Design
+dan Bantuan LPPSA di Kelantan.
+</p>
+
+<a class="btn" href="https://wa.me/60197781323">
+WhatsApp Konsultasi
+</a>
+
+</div>
+
 </section>
 
-<section class="dark">
-  <h2>Kenapa Pilih Kami</h2>
-  <div class="grid">
-    <div class="card"><h3>Konsultasi Awal</h3><p>Perbincangan awal untuk memahami bajet, tanah dan konsep rumah impian anda.</p></div>
-    <div class="card"><h3>Kos Telus</h3><p>Cadangan kerja dan bajet disusun dengan jelas sebelum projek diteruskan.</p></div>
-    <div class="card"><h3>Pemantauan Projek</h3><p>Kemaskini progress kerja dari semasa ke semasa sepanjang pembinaan.</p></div>
-  </div>
+<section id="about">
+
+<div class="section-title">
+<h2>Kenapa Pilih Kami</h2>
+<p>Solusi Design & Build untuk rumah impian anda.</p>
+</div>
+
+<div class="stats">
+
+<div class="stat">
+<h3>100%</h3>
+<p>Konsultasi Percuma</p>
+</div>
+
+<div class="stat">
+<h3>LPPSA</h3>
+<p>Bantuan Pembiayaan</p>
+</div>
+
+<div class="stat">
+<h3>Design</h3>
+<p>Ikut Bajet Anda</p>
+</div>
+
+<div class="stat">
+<h3>Build</h3>
+<p>Atas Tanah Sendiri</p>
+</div>
+
+</div>
+
 </section>
 
-<section id="portfolio">
-  <h2>Portfolio Projek</h2>
-  <div class="grid gallery">
-    <img src="berangan15.jpg" alt="Projek Banglo Kelantan">
-    <img src="2-1.jpg" alt="Pandangan Rumah">
-    <img src="berangan12.jpg" alt="Hadapan Rumah">
-  </div>
+<section id="projek">
+
+<div class="section-title">
+<h2>Projek Siap</h2>
+<p>Antara projek yang telah disiapkan.</p>
+</div>
+
+<div class="gallery">
+
+<img src="berangan15.jpg">
+<img src="berangan12.jpg">
+<img src="2-1.jpg">
+<img src="teliar1.jpg">
+<img src="teliar 3.jpg">
+<img src="teliar 4.jpg">
+<img src="teliar 5.jpg">
+
+</div>
+
 </section>
 
-<section id="process" class="process">
-  <h2>Proses Kerja</h2>
-  <div class="grid">
-    <div class="card"><h3>1. Konsultasi</h3><p>Kami semak keperluan, bajet dan status tanah.</p></div>
-    <div class="card"><h3>2. Site Visit</h3><p>Lawatan tapak untuk semakan keadaan tanah dan akses.</p></div>
-    <div class="card"><h3>3. Cadangan Design</h3><p>Penyediaan konsep rumah mengikut bajet dan keperluan.</p></div>
-    <div class="card"><h3>4. Submission</h3><p>Urusan pelan dan kelulusan pihak berkuasa berkaitan.</p></div>
-    <div class="card"><h3>5. Pembinaan</h3><p>Kerja pembinaan bermula selepas skop dan kelulusan disahkan.</p></div>
-    <div class="card"><h3>6. Handover</h3><p>Serahan rumah selepas kerja disiapkan mengikut skop.</p></div>
-  </div>
+<section id="pakej">
+
+<div class="section-title">
+<h2>Pakej Rumah</h2>
+<p>Pakej rumah mampu milik untuk pemilik tanah.</p>
+</div>
+
+<div class="package">
+
+<img src="RUMAH-KELANTAN-KU.jpg">
+
+<h3 style="margin-top:20px;font-size:32px;">
+Pakej Kelantanku
+</h3>
+
+<p style="font-size:22px;margin-top:15px;">
+Bermula RM130,000
+</p>
+
+</div>
+
 </section>
 
-<section id="contact">
-  <h2>Hubungi Kami</h2>
-  <p>Untuk konsultasi awal bina rumah atas tanah sendiri di Kelantan:</p>
-  <h3>Azwan: 019-778 1323</h3>
-  <a class="btn" href="https://wa.me/60197781323">WhatsApp Sekarang</a>
+<section id="contact" class="contact">
+
+<h2>Hubungi Kami</h2>
+
+<p>
+Muhamad Azwan<br>
+019-778 1323
+</p>
+
+<a class="btn" href="https://wa.me/60197781323">
+WhatsApp Sekarang
+</a>
+
 </section>
 
 <footer>
-  <p>© 2026 BinaRumahKelantan. All rights reserved.</p>
+© 2026 BinaRumahKelantan by QR8 Properties
 </footer>
+
+<a class="whatsapp"
+href="https://wa.me/60197781323">
+WhatsApp
+</a>
 
 </body>
 </html>
